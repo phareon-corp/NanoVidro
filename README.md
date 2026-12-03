@@ -27,13 +27,13 @@ Arquivos salvos vão para `~/Documentos/NanoVidro/`.
 ## Limites (ler antes de usar em artigo)
 
 - O potencial do vidro é **qualitativo**: dá GeO₄, PbOₙ (NC≈4), BO₃/SiO₄ e TR com NC 5–7, com
-  distâncias a ~0,05 Å das de Shannon no GP. Para números publicáveis, exporte em `.lmp` e rode
+  distâncias a ~0,05 Å das de Shannon no vidro 40GeO₂–60PbO. Para números publicáveis, exporte em `.lmp` e rode
   um potencial da literatura no LAMMPS.
 - A carga dos clusters (Ag₄²⁺ etc.) é um rótulo e entra como carga parcial na inserção; a
   geometria não muda com a carga (isso exigiria DFT, como no Shestakov 2013).
 - Os parâmetros cinéticos padrão da aba Formação (D₀, Ea, taxa de redução) são ilustrativos;
-  calibre com os seus TEM/absorção (ex.: tamanho médio de NP medido).
-- τ_D e R₀ da aba TR/ET devem vir dos seus decaimentos (ex.: GP 4.5Ag vs GP 4.5Ag2Yb).
+  calibre com medidas de TEM ou absorção (por exemplo, o tamanho médio das NPs).
+- τ_D e R₀ da aba TR/ET devem vir de medidas de decaimento (o mesmo vidro com e sem a terra rara).
 
 ## Estrutura do código
 
